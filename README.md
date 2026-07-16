@@ -11,7 +11,7 @@ Please read the whole brief before you start.
 
 ## The scenario
 
-You are building the back-end for **"Tony's Pizzeria"**, a small pizza shop that wants a
+You are building the back-end for **"GigaSlice Pizzeria"**, a small pizza shop that wants a
 simple ordering API. Customers browse the menu, place an order for one or more pizzas,
 and can check on or cancel their order while it is still being prepared.
 
@@ -95,10 +95,6 @@ you've gone too far.
 AI-assisted engineering is a core part of how we work at Gigacomm. **You are encouraged
 to use agentic coding tools** (e.g. Claude Code, Codex, Copilot). Using them well is a
 positive signal, not a negative one.
-
-There is a [`CLAUDE.md`](./CLAUDE.md) file in this repo with context and hints — that's
-the kind of file agentic tools read for project context. Feel free to use it, extend it,
-or add your own.
 
 In your submission, include a short note (a few sentences to a page) on **how you used
 AI**: which tools, roughly what you delegated to them, what you did yourself, and anything
