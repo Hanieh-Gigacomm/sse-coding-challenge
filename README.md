@@ -96,10 +96,6 @@ AI-assisted engineering is a core part of how we work at Gigacomm. **You are enc
 to use agentic coding tools** (e.g. Claude Code, Codex, Copilot). Using them well is a
 positive signal, not a negative one.
 
-In your submission, include a short note (a few sentences to a page) on **how you used
-AI**: which tools, roughly what you delegated to them, what you did yourself, and anything
-you had to correct or push back on. We're interested in your judgement, not just output.
-
 ---
 
 ## What to submit
@@ -118,30 +114,10 @@ Please provide:
 
 ### How to submit
 
-Unless we've agreed otherwise, push your solution to a **private Git repository** and
+Please push your solution to a **Git repository** and
 share access with your interviewers, or send a zip. Please **don't** open a public fork of
 this repo.
 
----
-
-## Getting started
-
-There's no scaffolding on purpose — how you lay out the project is part of what we're
-looking at. A typical setup:
-
-```bash
-# from your project root
-python -m venv .venv && source .venv/bin/activate
-pip install fastapi uvicorn pytest httpx
-
-# run the app (once you've created it)
-uvicorn app.main:app --reload
-
-# run the tests
-pytest
-```
-
-FastAPI serves interactive API docs at `http://localhost:8000/docs` once it's running.
 
 Good luck — and enjoy. If anything in this brief is unclear, make a sensible assumption,
 write it down in your README, and keep moving.
