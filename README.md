@@ -1,7 +1,6 @@
 # Gigacomm — Senior Software Engineer Coding Challenge
 
-Welcome, and thanks for taking the time to do this. This is a small, self-contained
-take-home exercise. It should take roughly **2–4 hours**. We are not looking for a
+Welcome, and thanks for taking the time to do this. This is a small, self-contained exercise. It should take roughly **2–4 hours**. We are not looking for a
 production system — we want to see how you design, test, and document a small back-end
 service, and how you work with AI-assisted tooling.
 
